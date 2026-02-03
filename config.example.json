@@ -1,0 +1,21 @@
+{
+  "_INSTRUCOES": "Este é um exemplo de config.json - O programa cria automaticamente",
+  
+  "api_id": "12345678",
+  "api_hash": "1a2b3c4d5e6f7g8h9i0j",
+  "phone_number": "+5581999999999",
+  
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1PC_ROM8KLx6AmBXhtVER9xojv21OJ37j4k9rRXszdw4/edit?gid=699307728#gid=699307728",
+  "sheet_name": "Resultados Clientes",
+  
+  "valor_unidade": 100.0,
+  
+  "coluna_nome": "Nome",
+  "coluna_resultado": "Resultado",
+  
+  "mensagem_template": "Olá {nome}! 👋\n\n📊 Resultado do período:\n💰 Lucro: {resultado_u} unidades\n💵 Valor a pagar: R$ {valor_reais}\n\n📋 Confira a planilha completa: {link_planilha}\n\nAguardo seu pagamento. Qualquer dúvida, estou à disposição!",
+  
+  "enviar_apenas_positivos": true,
+  
+  "clientes_selecionados": []
+}
